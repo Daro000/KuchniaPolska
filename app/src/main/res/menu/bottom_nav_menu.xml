@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/startFragment"
+        android:icon="@android:drawable/ic_menu_home"
+        android:title="@string/nav_start" />
+
+    <item
+        android:id="@+id/menuChoiceFragment"
+        android:icon="@android:drawable/ic_menu_add"
+        android:title="@string/nav_order" />
+
+    <item
+        android:id="@+id/summaryFragment"
+        android:icon="@android:drawable/ic_menu_view"
+        android:title="@string/nav_summary" />
+</menu>

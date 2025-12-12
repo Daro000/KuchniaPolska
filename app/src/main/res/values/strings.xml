@@ -1,3 +1,57 @@
 <resources>
-    <string name="app_name">KuchniaPolska</string>
+    <string name="app_name">Polska Kuchnia Tradycyjna</string>
+
+
+    <string name="nav_start">Start</string>
+    <string name="nav_order">Zamówienie</string>
+    <string name="nav_summary">Podsumowanie</string>
+
+
+    <string name="welcome_title">Witaj w Polskiej Kuchni Tradycyjnej</string>
+    <string name="welcome_subtitle">Autentyczne smaki Polski</string>
+    <string name="btn_start_order">Rozpocznij zamówienie</string>
+
+
+    <string name="menu_choice_title">Wybierz tryb zamówienia</string>
+    <string name="btn_ready_meals">Gotowe dania</string>
+    <string name="btn_custom_meal">Komponuj własne danie</string>
+
+
+    <string name="ready_meal_title">Gotowe zestawy</string>
+    <string name="choose_soup">Wybierz zupę</string>
+    <string name="choose_main">Wybierz danie główne</string>
+    <string name="choose_drink">Wybierz napój</string>
+    <string name="no_soup">Bez zupy</string>
+    <string name="no_drink">Bez napoju</string>
+    <string name="btn_add_to_order">Dodaj do zamówienia</string>
+
+
+    <string name="custom_meal_title">Skomponuj własne danie</string>
+    <string name="choose_base">Wybierz bazę</string>
+    <string name="choose_meat">Wybierz mięso</string>
+    <string name="choose_side">Wybierz dodatek</string>
+
+
+    <string name="summary_title">Podsumowanie zamówień</string>
+    <string name="current_order">Bieżące zamówienie</string>
+    <string name="all_orders">Wszystkie zamówienia</string>
+    <string name="person_order">Zamówienie osoby %d</string>
+    <string name="soup">Zupa: %s</string>
+    <string name="main_dish">Danie główne: %s</string>
+    <string name="drink">Napój: %s</string>
+    <string name="subtotal">Suma: %.2f zł</string>
+    <string name="btn_new_person">Dodaj kolejną osobę</string>
+    <string name="btn_place_order">Złóż zamówienie</string>
+    <string name="btn_clear_all">Wyczyść wszystko</string>
+    <string name="order_placed">Zamówienie złożone!</string>
+    <string name="no_orders">Brak zamówień</string>
+
+
+    <string name="current_total">Bieżące: %.2f zł</string>
+    <string name="all_total">Wszystkie: %.2f zł</string>
+
+
+    <string name="price_format">%.2f zł</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
 </resources>
