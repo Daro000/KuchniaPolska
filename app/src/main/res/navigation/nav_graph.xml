@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/startFragment">
+
+    <fragment
+        android:id="@+id/startFragment"
+        android:name="com.example.kuchniapolska.ui.StartFragment"
+        android:label="Start">
+        <action
+            android:id="@+id/action_start_to_menuChoice"
+            app:destination="@id/menuChoiceFragment"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/menuChoiceFragment"
+        android:name="com.example.kuchniapolska.ui.MenuChoiceFragment"
+        android:label="Wybór">
+        <action
+            android:id="@+id/action_menuChoice_to_readyMeal"
+            app:destination="@id/readyMealFragment" />
+        <action
+            android:id="@+id/action_menuChoice_to_customMeal"
+            app:destination="@id/customMealFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/readyMealFragment"
+        android:name="com.example.kuchniapolska.ui.ReadyMealFragment"
+        android:label="Gotowe dania">
+        <action
+            android:id="@+id/action_readyMeal_to_summary"
+            app:destination="@id/summaryFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/customMealFragment"
+        android:name="com.example.kuchniapolska.ui.CustomMealFragment"
+        android:label="Komponuj sam">
+        <action
+            android:id="@+id/action_customMeal_to_summary"
+            app:destination="@id/summaryFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/summaryFragment"
+        android:name="com.example.kuchniapolska.ui.SummaryFragment"
+        android:label="Podsumowanie" />
+
+</navigation>

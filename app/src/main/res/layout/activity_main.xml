@@ -45,7 +45,7 @@
         <!-- Fragment TotalBar -->
         <androidx.fragment.app.FragmentContainerView
             android:id="@+id/total_bar_container"
-            android:name="com.example.polskakuchnia.ui.TotalBarFragment"
+            android:name="com.example.polskakuchnia.TotalBarFragment"
             android:layout_width="match_parent"
             android:layout_height="@dimen/total_bar_height" />
 
