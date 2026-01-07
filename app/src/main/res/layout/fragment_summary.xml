@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background"
+    tools:context=".SummaryFragment">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Podsumowanie zamówień"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Lista zamówień -->
+        <TextView
+            android:id="@+id/tv_orders_list"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Brak zamówień"
+            android:textSize="16sp"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Suma całkowita -->
+        <TextView
+            android:id="@+id/tv_total_price"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Suma: 0.00 zł"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="@color/primary"
+            android:layout_marginBottom="24dp" />
+
+        <!-- PRZYCISKI -->
+        <Button
+            android:id="@+id/btn_new_order"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Nowe zamówienie"
+            android:layout_marginBottom="8dp" />
+
+        <Button
+            android:id="@+id/btn_finish"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Złóż zamówienie"
+            android:backgroundTint="@color/primary"
+            android:layout_marginBottom="8dp" />
+
+        <Button
+            android:id="@+id/btn_clear_all"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Wyczyść wszystko"
+            android:backgroundTint="#D32F2F" />
+
+    </LinearLayout>
+</ScrollView>

@@ -1,4 +1,4 @@
-import com.example.kuchniapolska.model.MenuItem
+package com.example.kuchniapolska.model
 
 data class PersonOrder(
     var soup: MenuItem? = null,

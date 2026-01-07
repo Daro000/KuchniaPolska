@@ -1,66 +1,62 @@
+package com.example.kuchniapolska.viewmodel
+
 import androidx.lifecycle.LiveData
 import androidx.lifecycle.MutableLiveData
 import androidx.lifecycle.ViewModel
 import com.example.kuchniapolska.model.MenuItem
-
+import com.example.kuchniapolska.model.Order
+import com.example.kuchniapolska.model.PersonOrder
 
 class OrderViewModel : ViewModel() {
 
     private val _currentPersonOrder = MutableLiveData<PersonOrder>(PersonOrder())
     val currentPersonOrder: LiveData<PersonOrder> = _currentPersonOrder
 
-
     private val _allOrders = MutableLiveData<Order>(Order())
     val allOrders: LiveData<Order> = _allOrders
-
 
     private val _currentTotal = MutableLiveData<Double>(0.0)
     val currentTotal: LiveData<Double> = _currentTotal
 
-
     private val _allTotal = MutableLiveData<Double>(0.0)
     val allTotal: LiveData<Double> = _allTotal
 
-
-    fun addSoup(soup: MenuItem) {
+    fun addSoup(soup: MenuItem?) {
         _currentPersonOrder.value = _currentPersonOrder.value?.copy(soup = soup)
         updateCurrentTotal()
     }
 
-
-    fun addMainDish(dish: MenuItem) {
+    fun addMainDish(dish: MenuItem?) {
         _currentPersonOrder.value = _currentPersonOrder.value?.copy(mainDish = dish)
         updateCurrentTotal()
     }
 
-
-    fun addDrink(drink: MenuItem) {
+    fun addDrink(drink: MenuItem?) {
         _currentPersonOrder.value = _currentPersonOrder.value?.copy(drink = drink)
         updateCurrentTotal()
     }
 
-
-    fun addIngredient(ingredient: MenuItem) {
-        _currentPersonOrder.value?.customIngredients?.add(ingredient)
-        updateCurrentTotal()
+    fun addIngredient(ingredient: MenuItem?) {
+        ingredient?.let {
+            _currentPersonOrder.value?.customIngredients?.add(it)
+            _currentPersonOrder.value = _currentPersonOrder.value
+            updateCurrentTotal()
+        }
     }
-
 
     fun confirmCurrentOrder() {
         _currentPersonOrder.value?.let { order ->
             _allOrders.value?.addPersonOrder(order)
-            _allOrders.value = _allOrders.value // trigger LiveData
+            _allOrders.value = _allOrders.value
             updateAllTotal()
             clearCurrentOrder()
         }
     }
 
-
-    private fun clearCurrentOrder() {
+    fun clearCurrentOrder() {
         _currentPersonOrder.value = PersonOrder()
         _currentTotal.value = 0.0
     }
-
 
     fun clearAllOrders() {
         _allOrders.value?.clear()

@@ -1,3 +1,7 @@
+package com.example.kuchniapolska.model
+
+
+
 data class Order(
     val personOrders: MutableList<PersonOrder> = mutableListOf()
 ) {

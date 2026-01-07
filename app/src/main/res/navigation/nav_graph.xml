@@ -1,13 +1,15 @@
 <?xml version="1.0" encoding="utf-8"?>
 <navigation xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
     android:id="@+id/nav_graph"
     app:startDestination="@id/startFragment">
 
     <fragment
         android:id="@+id/startFragment"
-        android:name="com.example.kuchniapolska.ui.StartFragment"
-        android:label="Start">
+        android:name="com.example.kuchniapolska.StartFragment"
+        android:label="Start"
+        tools:layout="@layout/fragment_start">
         <action
             android:id="@+id/action_start_to_menuChoice"
             app:destination="@id/menuChoiceFragment"
@@ -17,8 +19,9 @@
 
     <fragment
         android:id="@+id/menuChoiceFragment"
-        android:name="com.example.kuchniapolska.ui.MenuChoiceFragment"
-        android:label="Wybór">
+        android:name="com.example.kuchniapolska.MenuChoiceFragment"
+        android:label="Wybór"
+        tools:layout="@layout/fragment_menu_choice">
         <action
             android:id="@+id/action_menuChoice_to_readyMeal"
             app:destination="@id/readyMealFragment" />
@@ -29,8 +32,9 @@
 
     <fragment
         android:id="@+id/readyMealFragment"
-        android:name="com.example.kuchniapolska.ui.ReadyMealFragment"
-        android:label="Gotowe dania">
+        android:name="com.example.kuchniapolska.ReadyMealFragment"
+        android:label="Gotowe dania"
+        tools:layout="@layout/fragment_ready_meal">
         <action
             android:id="@+id/action_readyMeal_to_summary"
             app:destination="@id/summaryFragment" />
@@ -38,8 +42,9 @@
 
     <fragment
         android:id="@+id/customMealFragment"
-        android:name="com.example.kuchniapolska.ui.CustomMealFragment"
-        android:label="Komponuj sam">
+        android:name="com.example.kuchniapolska.CustomMealFragment"
+        android:label="Komponuj sam"
+        tools:layout="@layout/fragment_custom_meal">
         <action
             android:id="@+id/action_customMeal_to_summary"
             app:destination="@id/summaryFragment" />
@@ -47,7 +52,12 @@
 
     <fragment
         android:id="@+id/summaryFragment"
-        android:name="com.example.kuchniapolska.ui.SummaryFragment"
-        android:label="Podsumowanie" />
+        android:name="com.example.kuchniapolska.SummaryFragment"
+        android:label="Podsumowanie"
+        tools:layout="@layout/fragment_summary">
+        <action
+            android:id="@+id/action_summary_to_menuChoice"
+            app:destination="@id/menuChoiceFragment" />
+    </fragment>
 
 </navigation>

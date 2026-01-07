@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background"
+    tools:context=".CustomMealFragment">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Komponuj własne danie"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="16dp" />
+
+        <!-- ZUPY -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Zupy:"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginTop="8dp" />
+
+        <RadioGroup
+            android:id="@+id/rg_soups"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <RadioButton
+                android:id="@+id/rb_soup_none"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Bez zupy"
+                android:checked="true" />
+
+            <RadioButton
+                android:id="@+id/rb_soup_rosol"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Rosół - 8.00 zł" />
+
+            <RadioButton
+                android:id="@+id/rb_soup_zurek"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Żurek - 10.00 zł" />
+
+        </RadioGroup>
+
+        <!-- SKŁADNIKI -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Składniki (można wybrać więcej):"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginTop="16dp" />
+
+        <CheckBox
+            android:id="@+id/cb_ingredient_ziemniaki"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Ziemniaki - 5.00 zł" />
+
+        <CheckBox
+            android:id="@+id/cb_ingredient_kapusta"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Kapusta - 4.00 zł" />
+
+        <CheckBox
+            android:id="@+id/cb_ingredient_kasza"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Kasza gryczana - 6.00 zł" />
+
+        <CheckBox
+            android:id="@+id/cb_ingredient_mieso"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Mięso - 12.00 zł" />
+
+        <CheckBox
+            android:id="@+id/cb_ingredient_salatka"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Sałatka - 7.00 zł" />
+
+        <!-- NAPOJE -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Napoje:"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginTop="16dp" />
+
+        <RadioGroup
+            android:id="@+id/rg_drinks"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <RadioButton
+                android:id="@+id/rb_drink_none"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Bez napoju"
+                android:checked="true" />
+
+            <RadioButton
+                android:id="@+id/rb_drink_kompot"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Kompot - 5.00 zł" />
+
+            <RadioButton
+                android:id="@+id/rb_drink_woda"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Woda - 4.00 zł" />
+
+        </RadioGroup>
+
+        <!-- PRZYCISKI -->
+        <Button
+            android:id="@+id/btn_confirm"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Potwierdź i przejdź dalej"
+            android:layout_marginTop="24dp" />
+
+    </LinearLayout>
+</ScrollView>
