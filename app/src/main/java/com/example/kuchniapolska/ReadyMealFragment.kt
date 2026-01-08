@@ -32,28 +32,24 @@ class ReadyMealFragment : Fragment() {
         super.onViewCreated(view, savedInstanceState)
 
         binding.btnConfirm.setOnClickListener {
-            // Pobierz wybraną zupę
             val soup = when (binding.rgSoups.checkedRadioButtonId) {
                 R.id.rb_soup_rosol -> MenuItem("Rosół", 8.0, MenuCategory.SOUP)
                 R.id.rb_soup_zurek -> MenuItem("Żurek", 10.0, MenuCategory.SOUP)
                 else -> null
             }
 
-            // Pobierz wybrane danie główne
             val mainDish = when (binding.rgMainDishes.checkedRadioButtonId) {
                 R.id.rb_main_schabowy -> MenuItem("Schabowy z ziemniakami", 25.0, MenuCategory.MAIN_DISH)
                 R.id.rb_main_pierogi -> MenuItem("Pierogi ruskie", 20.0, MenuCategory.MAIN_DISH)
                 else -> null
             }
 
-            // Pobierz wybrany napój
             val drink = when (binding.rgDrinks.checkedRadioButtonId) {
                 R.id.rb_drink_kompot -> MenuItem("Kompot", 5.0, MenuCategory.DRINK)
                 R.id.rb_drink_woda -> MenuItem("Woda", 4.0, MenuCategory.DRINK)
                 else -> null
             }
 
-            // Dodaj do ViewModelu
             sharedViewModel.addSoup(soup)
             sharedViewModel.addMainDish(mainDish)
             sharedViewModel.addDrink(drink)

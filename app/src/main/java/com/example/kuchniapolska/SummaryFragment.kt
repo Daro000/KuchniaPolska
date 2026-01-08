@@ -29,22 +29,18 @@ class SummaryFragment : Fragment() {
     override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
         super.onViewCreated(view, savedInstanceState)
 
-        // Obserwuj wszystkie zamówienia
         sharedViewModel.allOrders.observe(viewLifecycleOwner) { order ->
             displayOrders(order.personOrders.size)
         }
 
-        // Obserwuj sumę całkowitą
         sharedViewModel.allTotal.observe(viewLifecycleOwner) { total ->
             binding.tvTotalPrice.text = String.format("Suma: %.2f zł", total)
         }
 
-        // Przycisk: Nowe zamówienie (wraca do MenuChoice)
         binding.btnNewOrder.setOnClickListener {
             findNavController().navigate(R.id.action_summary_to_menuChoice)
         }
 
-        // Przycisk: Złóż zamówienie (kończy proces)
         binding.btnFinish.setOnClickListener {
             Toast.makeText(
                 requireContext(),
@@ -52,12 +48,10 @@ class SummaryFragment : Fragment() {
                 Toast.LENGTH_LONG
             ).show()
 
-            // Wyczyść wszystko i wróć na start
             sharedViewModel.clearAllOrders()
             findNavController().navigate(R.id.startFragment)
         }
 
-        // Przycisk: Wyczyść wszystko
         binding.btnClearAll.setOnClickListener {
             sharedViewModel.clearAllOrders()
             Toast.makeText(requireContext(), "Wyczyszczono wszystkie zamówienia", Toast.LENGTH_SHORT).show()

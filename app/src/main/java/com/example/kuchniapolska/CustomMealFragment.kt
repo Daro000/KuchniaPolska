@@ -32,14 +32,12 @@ class CustomMealFragment : Fragment() {
         super.onViewCreated(view, savedInstanceState)
 
         binding.btnConfirm.setOnClickListener {
-            // Pobierz wybraną zupę
             val soup = when (binding.rgSoups.checkedRadioButtonId) {
                 R.id.rb_soup_rosol -> MenuItem("Rosół", 8.0, MenuCategory.SOUP)
                 R.id.rb_soup_zurek -> MenuItem("Żurek", 10.0, MenuCategory.SOUP)
                 else -> null
             }
 
-            // Pobierz wybrane składniki
             val ingredients = mutableListOf<MenuItem>()
 
             if (binding.cbIngredientZiemniaki.isChecked) {
@@ -58,18 +56,15 @@ class CustomMealFragment : Fragment() {
                 ingredients.add(MenuItem("Sałatka", 7.0, MenuCategory.INGREDIENT))
             }
 
-            // Pobierz wybrany napój
             val drink = when (binding.rgDrinks.checkedRadioButtonId) {
                 R.id.rb_drink_kompot -> MenuItem("Kompot", 5.0, MenuCategory.DRINK)
                 R.id.rb_drink_woda -> MenuItem("Woda", 4.0, MenuCategory.DRINK)
                 else -> null
             }
 
-            // Dodaj do ViewModelu
             sharedViewModel.addSoup(soup)
 
-            // Dodaj składniki jako danie główne (pierwszy składnik)
-            // lub dodaj je osobno
+
             for (ingredient in ingredients) {
                 sharedViewModel.addIngredient(ingredient)
             }

@@ -8,7 +8,7 @@
     android:layout_height="match_parent"
     tools:context=".MainActivity">
 
-    <!-- Górny pasek (opcjonalnie można ukryć) -->
+
     <com.google.android.material.appbar.AppBarLayout
         android:id="@+id/appBarLayout"
         android:layout_width="match_parent"
@@ -25,7 +25,6 @@
 
     </com.google.android.material.appbar.AppBarLayout>
 
-    <!-- Fragment z nawigacją -->
     <androidx.fragment.app.FragmentContainerView
         android:id="@+id/nav_host_fragment"
         android:name="androidx.navigation.fragment.NavHostFragment"
@@ -35,21 +34,20 @@
         app:layout_behavior="@string/appbar_scrolling_view_behavior"
         app:navGraph="@navigation/nav_graph" />
 
-    <!-- Stały pasek z sumą zamówień (nad BottomNavigation) -->
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:layout_gravity="bottom"
         android:orientation="vertical">
 
-        <!-- Fragment TotalBar -->
+
         <androidx.fragment.app.FragmentContainerView
             android:id="@+id/total_bar_container"
-            android:name="com.example.polskakuchnia.TotalBarFragment"
+            android:name="com.example.kuchniapolska.TotalBarFragment"
             android:layout_width="match_parent"
             android:layout_height="@dimen/total_bar_height" />
 
-        <!-- Bottom Navigation -->
+
         <com.google.android.material.bottomnavigation.BottomNavigationView
             android:id="@+id/bottom_navigation"
             android:layout_width="match_parent"

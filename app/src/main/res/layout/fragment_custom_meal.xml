@@ -21,7 +21,6 @@
             android:textStyle="bold"
             android:layout_marginBottom="16dp" />
 
-        <!-- ZUPY -->
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
@@ -56,7 +55,6 @@
 
         </RadioGroup>
 
-        <!-- SKŁADNIKI -->
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
@@ -95,7 +93,6 @@
             android:layout_height="wrap_content"
             android:text="Sałatka - 7.00 zł" />
 
-        <!-- NAPOJE -->
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
@@ -130,7 +127,6 @@
 
         </RadioGroup>
 
-        <!-- PRZYCISKI -->
         <Button
             android:id="@+id/btn_confirm"
             android:layout_width="match_parent"

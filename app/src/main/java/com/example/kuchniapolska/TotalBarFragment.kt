@@ -27,7 +27,6 @@ class TotalBarFragment : Fragment() {
     override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
         super.onViewCreated(view, savedInstanceState)
 
-        // Obserwujemy dane z ViewModelu
         sharedViewModel.currentTotal.observe(viewLifecycleOwner) { total ->
             binding.tvCurrentTotal.text = String.format("%.2f zł", total)
         }
